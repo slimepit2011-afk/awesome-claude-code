@@ -39,6 +39,7 @@ Tested Model Context Protocol servers that give Claude Code superpowers:
 | **PostgreSQL MCP** | Database | Safe query execution and schema inspection directly within chat. | [Postgres MCP](https://github.com/modelcontextprotocol/servers) |
 | **Context Memory MCP** | Persistent State | Long-term memory graph across coding sessions. | [Memory MCP](https://github.com/modelcontextprotocol/servers) |
 | **Git Automation MCP** | Version Control | Automated PR management and commit inspection. | [Git MCP](https://github.com/modelcontextprotocol/servers) |
+| **Zipline MCP** | CI/CD | Reads GitHub Actions job logs, reruns jobs and shows run costs on Zipline runners. | [Zipline MCP](https://zipline.fast/docs/mcp) |
 
 ---
 
